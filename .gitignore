@@ -1,0 +1,12 @@
+node_modules/
+out/
+release/
+release.noindex/
+拾贴.app/
+.DS_Store
+*.log
+resources/bin/
+.local-signing/
+artifacts/
+*.dmg
+*.app/
