@@ -56,6 +56,7 @@
 环境要求：macOS、Node.js **22.12 或更高版本**、npm，以及 Apple Command Line Tools。首次执行 `xcode-select --install` 安装命令行工具；已经安装则无需重复操作。
 
 ```bash
+git clone https://github.com/KittyA001/clipboard-desktop.git
 cd clipboard-desktop
 npm install
 npm run dev

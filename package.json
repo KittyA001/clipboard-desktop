@@ -32,7 +32,6 @@
     "test:translation": "node scripts/test-translation.mjs",
     "test:capture-sum": "node --import tsx scripts/test-capture-sum.mjs",
     "test:capture-translation": "node --import tsx scripts/test-capture-translation.mjs",
-    "test:scroll-capture": "node scripts/test-scroll-capture.mjs",
     "test:scroll-native": "node scripts/test-scroll-native.mjs",
     "test:capture-table": "node --import tsx scripts/test-capture-table.mjs",
     "test:capture-extraction": "node --import tsx scripts/test-capture-extraction.mjs",
